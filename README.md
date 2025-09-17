@@ -1,66 +1,102 @@
-# Snapster Trading BOT
+## Crypto Trading Bot
 
-Snapster BOT is a Python bot designed to streamline automation processes on the Snapster platform and help users effortlessly complete their daily tasks. This bot saves time with its various features.
+Automate routine crypto trading workflows with a reliable, easy‑to‑use Python bot. Crypto Trading Bot helps you save time by handling repetitive actions and executing predefined routines on your behalf.
 
-[Click to register for Snapster](https://t.me/snapster_bot?start=ref_86O76QKbdsaAQj)
+---
 
-## Features
+### Highlights
 
-- **Automatic Account Information Retrieval**: Automatically fetch your account details.
-- **Automatic Daily Reward Collection**: Never miss your daily rewards.
-- **Automatic League Bonus Collection**: Automatically collects your league bonuses.
-- **Automatic Referral Reward Collection**: Collects your referral system rewards.
-- **Automatic Mining Reward Collection**: Collects rewards from mining automatically.
-- **Automatic Task Completion**: Completes tasks on your behalf.
-- **Multiple Account Support**: Manage multiple accounts at once.
+- **Automated routines**: Executes supported tasks hands‑free based on your configuration.
+- **Account handling**: Manages one or multiple accounts as configured.
+- **Scheduling**: Runs on intervals without manual intervention.
+- **Verbose logging**: Clear, timestamped console output for visibility.
 
-## Requirements
+---
 
-Before you start using Snapster BOT, make sure the following software is installed on your computer:
+### Quick start
 
-- **Python 3.9 or higher**
-- **PIP** (Python Package Installer)
+1) Ensure prerequisites are installed
+   - **Python 3.9+**
+   - **pip** (Python package installer)
 
-## Installation
-
-- Clone the Repository
-
-- Install Dependencies
-
+2) Install dependencies
 ```bash
 pip install -r requirements.txt
 ```
 
-## Configuration
-
-Before using Snapster BOT, edit the `query.txt` file in the project’s root directory and enter the required information.
-
-### `query.txt` Format:
-
+3) Configure your settings in `query.txt`
 ```bash
-query_id=ACCOUNT_QUERY_ID
-user=USERNAME
+# Example keys (adapt to your setup)
+key_1=VALUE_1
+key_2=VALUE_2
 ```
+- Put each key/value on a new line as `key=value`.
+- Keep this file private; do not commit secrets.
 
-- **query_id**: Your Snapster account’s unique query ID.
-- **user**: Your Snapster account username.
-
-Fill in this file with your details and save it.
-
-## Running the Bot
-
-To run the bot, use one of the following commands:
-
+4) Run the bot
 ```bash
 python bot.py
 ```
 
-Once the bot starts successfully, it will automate the tasks on the Snapster platform for you.
+When running successfully, the bot will begin automating supported actions per your configuration.
 
-## Contribution
+---
 
-Leave a star in the repo to Contribute
+### Installation (details)
 
-## License
+1) Clone the repository
+```bash
+git clone https://github.com/harsimranjit-passion/crypto-trading-bot
+cd crypto-trading-bot
+```
 
-This project is licensed under the [MIT License](LICENSE). You can review the license details in the license file.
+2) (Optional) Create and activate a virtual environment
+```bash
+python -m venv .venv
+.\.venv\Scripts\activate
+```
+
+3) Install Python dependencies
+```bash
+pip install -r requirements.txt
+```
+
+---
+
+### Configuration
+
+Place a `query.txt` file at the project root. Use the format shown above. Keep this file private and do not commit it to version control.
+
+Tips:
+- If you manage multiple accounts, prepare distinct `query.txt` files per account and run the bot separately for each configuration.
+- Validate your configuration values before starting the bot.
+
+---
+
+### Troubleshooting
+
+- **Python not found**: Install Python 3.9+ and ensure `python` and `pip` are on your PATH.
+- **Dependency errors**: Re‑run `pip install -r requirements.txt` and check your internet connection.
+- **Authentication/permission issues**: Re‑create `query.txt` carefully and confirm your configuration keys/values are correct.
+- **Unexpected crashes**: Share the full error message when opening an issue so it’s easier to help.
+
+---
+
+### Contributing
+
+Contributions are welcome!
+- Open an issue to discuss improvements or report bugs.
+- Fork the repo and submit a pull request with clear, minimal edits.
+- If you find this useful, please ⭐ the repository.
+
+---
+
+### Security
+
+Please review our security guidelines and disclosure policy in [`SECURITY.md`](SECURITY.md) before reporting vulnerabilities.
+
+---
+
+### License
+
+Licensed under the [MIT License](LICENSE).
